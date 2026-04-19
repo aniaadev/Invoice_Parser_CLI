@@ -1,5 +1,5 @@
 [project]
 name = "invoice-parser-cli"
-version = "0.5.0"
+version = "0.6.1"
 description = "CLI tool extracting structured line items from vendor PDF invoices"
 requires-python = ">=3.11"
